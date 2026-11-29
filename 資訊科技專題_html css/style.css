@@ -1,0 +1,197 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* googlefont字體設定與整體底色 */
+body {
+  font-family: "Noto Serif TC", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  background-color: #f9f6f0; /* 溫潤燕麥奶白底色 */
+  color: #4a3f35; /* 深烘焙咖啡色文字，比純黑更柔和 */
+  letter-spacing: 0.04em; /* 微微拉開字距，增加日系文青感 */
+}
+
+header {
+  background-color: #e8ddd0; /* 淺焙奶茶色頁首 */
+  color: #4a3b32;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 4vw;
+  border-bottom: 1px solid #dcd0c0;
+}
+
+header a {
+  color: #5c4b40;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+header a:hover {
+  color: #a47551; /* 滑鼠移過去變焦糖棕 */
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+header li {
+  list-style: none;
+}
+
+header ul {
+  display: flex;
+  gap: 3vw;
+}
+
+h1 {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.welcome {
+  background-color: #f2ebe1; /* 淡奶泡色公告列 */
+  color: #7a6354;
+  font-size: 14px;
+  width: 100%;
+  padding: 12px 20px;
+  text-align: center;
+  border-bottom: 1px solid #e6dcd0;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+  padding-bottom: 56px;
+}
+
+main section:not(.welcome) {
+  width: 90%;
+  max-width: 780px;
+  background-color: #fffdf9; /* 帶點暖調的象牙白卡片 */
+  border: 1px solid #e6dcd0;
+  border-radius: 10px;
+  padding: 22px;
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  box-shadow: 0 4px 16px rgba(139, 115, 97, 0.06);
+}
+
+main section:not(.welcome) img {
+  width: 42%;
+  max-width: 280px;
+  height: auto;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.product-info {
+  flex: 1;
+  text-align: left;
+}
+
+/* 商品代號與發起人左右兩欄 */
+.product-meta {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.product-meta h5 {
+  flex: 1;
+  background-color: #f4ece2; /* 淺奶茶標籤底色 */
+  color: #6e5849;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 7px 10px;
+  border: 1px solid #dfd3c3;
+  border-radius: 6px;
+  text-align: center;
+}
+
+main section:not(.welcome) h3 {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.6;
+  color: #3e322c;
+  margin-bottom: 20px;
+}
+
+main section:not(.welcome) h4 {
+  display: inline-block;
+  background-color: #a47e65; /* 暖焦糖棕按鈕 */
+  color: #fffdf9;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 9px 28px;
+  border-radius: 6px;
+  cursor: pointer;
+  letter-spacing: 0.06em;
+  transition:
+    background-color 0.2s ease,
+    transform 0.1s ease;
+}
+
+main section:not(.welcome) h4:hover {
+  background-color: #8c6850;
+}
+
+main section:not(.welcome) h4:active {
+  transform: scale(0.98);
+}
+
+footer {
+  text-align: center;
+  padding: 22px;
+  background-color: #e8ddd0;
+  color: #6e5849;
+  font-size: 13px;
+  border-top: 1px solid #dcd0c0;
+}
+/* 註冊與登入頁面專屬樣式 */
+main section.signin {
+  display: block; /* 覆蓋原本商品卡片的 flex 橫向排版 */
+  max-width: 450px;
+  text-align: center;
+}
+
+main section.signin h3 {
+  margin-bottom: 20px;
+}
+
+main section.signin form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+main section.signin input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: inherit; /* 繼承 Noto Serif TC 字體 */
+  font-size: 15px;
+}
+
+main section.signin button {
+  background-color: #ccc;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+main section.signin button:hover {
+  background-color: #a47e65;
+}
